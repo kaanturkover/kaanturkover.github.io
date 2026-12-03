@@ -229,7 +229,7 @@ a,nav a,.morebtn,.bl a,details.more summary{transition:color .35s ease,border-co
       <p class="role">BSc MEng · Born June 2006 · Updated 3 December 2026</p>
       <p class="lede">When I was a kid, my favorite thing was to come up with ambitious ideas and get them into existence.<br>It's still the same, just with a bit more experience.</p>
       <div class="links">
-        <a href="#contact">Email</a><a href="https://linkedin.com/in/ilhan-kaan-turkover-726ba4212">LinkedIn</a><a href="https://mgma.space/p/ikt">Company Page</a>
+        <a href="mailto:ilhan@mgma.space">Email</a><a href="https://linkedin.com/in/ilhan-kaan-turkover-726ba4212">LinkedIn</a><a href="https://mgma.space/p/ikt">Company Page</a>
       </div>
     </div>
   </div>
@@ -347,13 +347,13 @@ const chapters=[
   s:[{src:'img/story/childhood.jpg',w:1012,h:1800,cap:'Showing my grandmother the LEGO city I had built.',fit:'contain'}],
   pj:[['MagnetMode Team','Co-founder, leader · 2020 – 2024']]},
  {ph:'Discipline',y:'2022–2025',l:'Istanbul, Türkiye',t:'Three months in a rented physics lab',p:'In 11th grade our school let us "rent" its physics lab for three months. We turned it into a workshop and built a superconductivity-based launch system for aircraft: a magnetic accelerator meant to let combat drones take off with less fuel, longer endurance and shorter runways. It became a national physics award and our first patents.',
-  s:[{src:'img/story/istanbul.jpg',w:1600,h:1200,cap:'Me (centre) and co-founder Osman Kaan Ezgu (left), mid-build. Every bench is a different subsystem.',by:'Gurkan Eren Turan'}],
+  s:[{src:'img/story/istanbul.jpg',w:1600,h:1200,cap:'Me (centre) and co-founder Osman Kaan Ezgu (left), mid-build.',by:'Gurkan Eren Turan'}],
   pj:[['Magnetic accelerator for UCAV flight endurance','11/2023 – 06/2024'],['Floating magnetic accelerator for naval frigates','01/2025 – 06/2025'],['AI-powered runway platform for UCAVs and UAVs','01/2025 – 12/2025']]},
  {ph:'Ambition',y:'2025–2026',l:'Turin, Italy',t:'Turin, and a turn toward orbit',p:'In 2025 I moved to Turin to study mechanical engineering at Politecnico di Torino. Within weeks the questions had changed altitude: what if a satellite could be built like that LEGO city, snapped together, rearranged and upgraded after launch instead of thrown away? That question became GroupSat. In February 2026 a small team formed around it, Gurkan flew in from Istanbul, and our first space papers followed.',
-  s:[{src:'img/story/turin.jpg',w:1012,h:1800,cap:'Early weeks at our new i3p office. Gurkan had just arrived in Italy.',fit:'contain',by:'Ilhan Kaan Turkover'}],
+  s:[{src:'img/story/turin.jpg',w:1012,h:1800,cap:'Early weeks at our new i3p office. Gurkan, Kuzey, Elisa, mid-build again.',fit:'contain',by:'Ilhan Kaan Turkover'}],
   pj:[['GroupSat in-orbit upgradable hosting platform','01/2026 – present'],['Programmable pulse-power architecture','12/2025 – present']]},
- {ph:'Velocity',y:'2026',l:'San Francisco, US',t:'Bringing it to San Francisco',p:'In November 2026 three of us packed the last electronics into our bags and flew to San Francisco, to Founders Inc at Fort Mason. In just 20 days, in a shared hardware lab, we built our full 6U CubeSat prototype: a robotic arm learned to pick parts, coils pushed a mover across a test bed, a solar array unfolded on command. Then we packed it all back into our bags and flew home to keep building.',
-  s:[{src:'img/story/sf.jpg',w:1800,h:1350,cap:'Prototype update: solar array deployed.',by:'Ilhan Kaan Turkover'}],
+ {ph:'Velocity',y:'>2026',l:'San Francisco, US',t:'Bringing it to San Francisco',p:'In November 2026 three of us packed the last electronics into our bags and flew to San Francisco, to Founders Inc at Fort Mason. In just 20 days, in a shared hardware lab, we built our full 6U CubeSat prototype: a robotic arm learned to pick parts, coils pushed a mover across a test bed, a solar array unfolded on command. Then we packed it all back into our bags and flew home to keep building.',
+  s:[{src:'img/story/sf.jpg',w:1800,h:1350,cap:'Our full 6U CubeSat prototype, built in 20 days at Founders Inc.',by:'Ilhan Kaan Turkover'}],
   pj:[]}
 ];
 const pin='<svg width="11" height="14" viewBox="0 0 11 14" aria-hidden="true"><path d="M5.5 0C2.5 0 0 2.4 0 5.4 0 9.4 5.5 14 5.5 14S11 9.4 11 5.4C11 2.4 8.5 0 5.5 0Zm0 7.4a2 2 0 1 1 0-4 2 2 0 0 1 0 4Z" fill="currentColor"/></svg>';
@@ -373,14 +373,14 @@ $('chapters').innerHTML=chapters.map((c,i)=>`<article class="ch">${print(c.s[0],
 
 const pubs=[
  ['wave',32,'s','Programmable Pulse-Power Architecture for Multi-Purpose, High-Power Space Missions','Co-author','International Astronautical Congress (IAC), International Astronautical Federation','https://dl.iafastro.directory/event/IAC-2026/paper/109560/','Paper','2026'],
- ['orbit',31,'n','An Analysis on the Contribution of Robotic Manipulation to Space Beaming Applications','Lead author','International Symposium on Artificial Intelligence, Robotics and Automation in Space (i-SAIRAS)','https://www.esa.int/articles/i-sairas','Paper','2026']
+ ['orbit',31,'n','An Analysis on the Contribution of Robotic Manipulation to Space Beaming Applications','Co-author','International Symposium on Artificial Intelligence, Robotics and Automation in Space (i-SAIRAS)','https://www.esa.int/articles/i-sairas','Paper','2026']
 ];
 $('publist').innerHTML=pubs.map(p=>`<div class="pub">${media(p[0],p[1],p[2])}<div><h3>${p[3]}</h3><p>${p[4]}</p><p class="venue">${p[5]}, ${p[8]}</p><div class="bl"><a href="${p[6]}" target="_blank" rel="noopener">${p[7]}</a></div></div></div>`).join('');
 
 const pats=[
- ['2025','Thrust and Levitation','WO 2025/259238 · World Intellectual Property Organization (PCT) · lead inventor','WIPO'],
+ ['2025','Thrust and Levitation','WO 2025/259238 · World Intellectual Property Organization (PCT)','WIPO'],
  ['2024','Thrust and Levitation','TR 2024/006527 · Turkish Patent and Trademark Office','TR'],
- ['2024','Relay System Adaptable to Any Configuration','TR 2024/013298 · Turkish Patent and Trademark Office · co-inventor','TR']
+ ['2024','Relay System Adaptable to Any Configuration','TR 2024/013298 · Turkish Patent and Trademark Office','TR']
 ];
 $('patlist').innerHTML=pats.map(p=>`<li><span class="yr">${p[0]}</span><span class="what">${p[1]}<small>${p[2]}</small></span><span class="tag">${p[3]}</span></li>`).join('');
 
