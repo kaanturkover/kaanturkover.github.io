@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ilhan Kaan Turkover</title>
+<meta name="description" content="Ilhan Kaan Turkover: 15 years of building, in phases. Builder story, publications, patents, awards and a life gallery.">
+<link rel="canonical" href="https://www.ikturkover.com/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.ikturkover.com/">
+<meta property="og:title" content="Ilhan Kaan Turkover">
+<meta property="og:description" content="15 years of building, in phases. Builder story, publications, patents, awards and a life gallery.">
+<meta property="og:image" content="https://www.ikturkover.com/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.ikturkover.com/og.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600;7..72,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE personal research-founder page: quiet, text-first, lots of media, a story told in chapters
+   IDEA a lab notebook bound like a scientific plate: field lines, figure numbers, hanging years
+   PICTURE the portrait up top; each chapter opens on a full-width slideshow
+   COLOUR white paper, ink, carmine (north pole) and prussian (south pole) as the two working inks
+   TYPE Literata for reading and names, Inter for small UI
+   LAYOUT laptop: photo + name + links in one row, then chapters; phone: stacked */
+:root{color-scheme:light;--bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#e9ecf2);--mute:light-dark(#5b6270,#9aa3b2);--rule:light-dark(#e4e6ea,#262b35);--soft:light-dark(#f5f6f8,#171b22);--n:light-dark(#c1121f,#ff5a63);--s:light-dark(#0b4f8a,#6aa9e6)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background-color:var(--bg);background-image:linear-gradient(rgba(11,79,138,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(11,79,138,.07) 1px,transparent 1px),linear-gradient(rgba(11,79,138,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(11,79,138,.035) 1px,transparent 1px);background-size:40px 40px,40px 40px,8px 8px,8px 8px;background-attachment:fixed;color:var(--ink);font:17px/1.6 Literata,Georgia,serif;overflow-x:clip}
+a{color:var(--s);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{color:var(--n)}
+img,svg{max-width:100%}
+.wrap{max-width:760px;margin:0 auto;padding:0 max(5vw,16px)}
+.ui{font-family:Inter,system-ui,sans-serif}
+.k{font:500 13px Inter,sans-serif;color:var(--mute)}
+.draft{font:13px/1.4 Inter,system-ui,sans-serif;color:var(--mute);background:var(--soft);padding:8px max(5vw,16px);text-align:center}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+nav .wrap{display:flex;gap:4px 18px;flex-wrap:wrap;align-items:center;min-height:52px;font:500 14px Inter,system-ui,sans-serif}
+nav a{color:var(--ink);text-decoration:none;padding:6px 0}
+nav a:hover{color:var(--n)}
+nav .me{font:600 16px Literata,serif;margin-right:auto}
+header{padding:44px 0 20px}
+.intro{display:grid;grid-template-columns:var(--ph,140px) minmax(0,1fr);gap:28px;align-items:start}
+.intro .photo{width:var(--ph,140px)}
+.photo{width:140px;aspect-ratio:1;border-radius:4px;overflow:hidden;background:var(--soft)}
+.photo img{display:block;width:100%;height:100%;object-fit:cover}
+h1{font-size:clamp(26px,3.6vw,34px);line-height:1.05;letter-spacing:-.02em;margin:0 0 4px;font-weight:700;text-wrap:balance}
+.role{margin:0 0 12px;font:500 15px Inter,system-ui,sans-serif;color:var(--mute)}
+.lede{margin:0 0 14px;font-size:17px;max-width:62ch}
+.links{display:flex;flex-wrap:wrap;gap:6px 18px;font:500 14px Inter,system-ui,sans-serif}
+.cap{font:13px/1.45 Inter,system-ui,sans-serif;color:var(--mute);margin:6px 0 0}
+section{padding:48px 0 8px}
+h2{font-size:30px;line-height:1.1;letter-spacing:-.01em;margin:0 0 6px}
+.sub{color:var(--mute);margin:0 0 24px;font-size:16px}
+.m{position:relative;aspect-ratio:4/3;border-radius:3px;overflow:hidden;background:var(--soft)}
+.m svg{display:block;width:100%;height:100%}
+.ch{padding:0 0 56px}
+.show{position:relative}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:4px;background:#0d0f13}
+.slides::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;aspect-ratio:16/9;margin:0;position:relative;overflow:hidden}
+.slide img{display:block;width:100%;height:100%;object-fit:cover}
+.slide img.contain{object-fit:contain;position:relative}
+.slide img.bg{position:absolute;inset:0;filter:blur(28px) brightness(.55);transform:scale(1.15)}
+.slide .m{aspect-ratio:auto;height:100%;border-radius:0}
+.sbtn{position:absolute;top:calc(50% - 22px);width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.9);color:#10131a;font-size:18px;cursor:pointer;box-shadow:0 1px 6px rgba(0,0,0,.25)}
+.sbtn:focus-visible{outline:2px solid var(--n);outline-offset:2px}
+.sbtn[disabled]{opacity:0;pointer-events:none}
+.sprev{left:12px}.snext{right:12px}
+.sfoot{display:flex;justify-content:space-between;gap:12px;margin:8px 0 0;font:13px/1.4 Inter,system-ui,sans-serif;color:var(--mute)}
+.scap small{display:block;font-size:12px;margin-top:2px}
+.loc{display:inline-flex;gap:6px;align-items:center;font:500 13px Inter,system-ui,sans-serif;color:var(--mute);flex-basis:100%}
+.sfoot b{color:var(--ink);font-weight:600;white-space:nowrap}
+.chmeta{display:flex;gap:6px 14px;align-items:baseline;flex-wrap:wrap;margin:18px 0 4px}
+.yr{font:600 15px Inter,system-ui,sans-serif;color:var(--n);white-space:nowrap;padding-top:4px}
+.ch h3{margin:0;font-size:24px;line-height:1.2;letter-spacing:-.01em}
+.ch p{margin:6px 0 14px;max-width:66ch}
+.built{display:flex;flex-wrap:wrap;gap:10px}
+.pj{display:flex;flex-direction:column;gap:2px;padding:10px 14px;border:1px solid var(--rule);border-radius:4px;color:var(--ink);font:14px/1.35 Inter,system-ui,sans-serif;max-width:100%}
+.pj b{font-weight:600}
+.pj span{color:var(--mute);font-size:13px}
+.pub{display:grid;grid-template-columns:150px minmax(0,1fr);gap:20px;padding:18px 0;border-top:1px solid var(--rule)}
+.pub .m{aspect-ratio:16/10}
+.pub h3{font-size:18px;line-height:1.3;margin:0 0 4px}
+.pub p{margin:0 0 4px;font-size:15px;color:var(--mute)}
+.venue{color:var(--ink)!important;font-style:italic}
+.bl{font:500 13px Inter,sans-serif;display:flex;flex-wrap:wrap;gap:4px 14px}
+.rows{list-style:none;padding:0;margin:0}
+.rows li{display:grid;grid-template-columns:88px minmax(0,1fr) auto;gap:4px 24px;padding:14px 0;border-top:1px solid var(--rule);align-items:baseline}
+.rows .what{font-size:17px}
+.rows .what small{display:block;color:var(--mute);font-size:15px}
+.rows .tag{font:500 13px Inter,sans-serif;color:var(--s);white-space:nowrap}
+details.more{margin-top:6px;border-top:1px solid var(--rule);padding-top:12px}
+details.more summary{cursor:pointer;font:500 14px Inter,sans-serif;color:var(--s);min-height:32px}
+.essay{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;padding:20px;background:var(--soft);border-radius:4px;margin-bottom:12px}
+.essay h3{font-size:24px;line-height:1.15;margin:4px 0 8px}
+.essay p{margin:0 0 10px;font-size:16px}
+#life{container-type:inline-size}
+.life{--c:4;display:grid;grid-template-columns:repeat(var(--c),minmax(0,1fr));grid-auto-rows:calc((100cqi - (var(--c) - 1)*6px)/var(--c));grid-auto-flow:dense;gap:6px}
+.life button{all:unset;cursor:pointer;display:block;border-radius:3px;overflow:hidden;position:relative}
+.life button.w{grid-column:span 2}
+.life button.t{grid-row:span 2}
+.life button.b{grid-column:span 2;grid-row:span 2}
+.life button.off{display:none}
+.morebar{display:flex;justify-content:center;margin-top:18px}
+.morebtn{min-height:44px;padding:0 22px;border-radius:99px;border:1px solid var(--rule);background:var(--bg);color:var(--ink);font:500 14px Inter,system-ui,sans-serif;cursor:pointer}
+.morebtn:hover,.morebtn:focus-visible{border-color:var(--n);color:var(--n);outline:none}
+.life button:focus-visible{outline:2px solid var(--n);outline-offset:2px}
+.life button img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .3s;background:var(--soft)}
+.life button:hover img{transform:scale(1.03)}
+.life .play{position:absolute;right:8px;bottom:8px;width:26px;height:26px;border-radius:50%;background:rgba(10,12,16,.7);display:grid;place-items:center}
+.life .play::before{content:'';border-left:9px solid #fff;border-top:6px solid transparent;border-bottom:6px solid transparent;margin-left:2px}
+.lb{position:fixed;inset:0;z-index:20;background:rgba(10,12,16,.86);display:grid;place-items:center;padding:16px}
+.lb[hidden]{display:none}
+.lbin{position:relative;width:min(960px,100%);max-height:100%;display:grid;grid-template-columns:minmax(0,1fr) 260px;background:var(--bg);border-radius:6px;overflow:hidden}
+.lbimg{background:#0d0f13;display:grid;place-items:center;min-height:320px;max-height:86vh}
+.lbimg img,.lbimg video{display:block;max-width:100%;max-height:86vh;width:auto;height:auto}
+.lbtxt{padding:24px 22px}
+.lbhint{display:block;margin-top:10px;font:12.5px Inter,system-ui,sans-serif;color:var(--mute)}
+.lbtxt h3{margin:0 0 8px;font-size:22px;line-height:1.2}
+.lbtxt p{margin:0 0 14px;font-size:16px}
+.lb button.lbx,.lb button.lbn{position:absolute;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.9);color:#10131a;font-size:20px;cursor:pointer}
+.lbx{top:10px;right:10px}
+.lbprev{left:10px;top:calc(50% - 22px)}
+.lbnext{right:270px;top:calc(50% - 22px)}
+.lb button:focus-visible{outline:2px solid var(--n)}
+footer{margin-top:56px;padding:36px 0 48px;border-top:1px solid var(--rule)}
+footer p{margin:0 0 8px;max-width:60ch}
+@media(prefers-reduced-motion:reduce){.flow{animation:none!important}html{scroll-behavior:auto}}
+@keyframes flow{to{stroke-dashoffset:-40}}
+.think .tl{stroke-dasharray:2 10;animation:flow 3s linear infinite}
+@media(prefers-reduced-motion:reduce){.think .tl{animation:none}}
+@media(max-width:700px){.essay{grid-template-columns:minmax(0,1fr)}.pub{grid-template-columns:110px minmax(0,1fr);gap:14px}.lbin{grid-template-columns:minmax(0,1fr)}.lbnext{right:10px}.lbprev,.lbnext{top:calc(37vw - 22px)}.life{--c:3}.slide{aspect-ratio:4/3}}
+@media(max-width:600px){.intro{grid-template-columns:var(--ph,88px) minmax(0,1fr);gap:0 16px}.intro>div:last-child{display:contents}.intro .photo{grid-row:1/4;align-self:start}.intro h1{grid-column:2;grid-row:1}.intro .role{grid-column:2;grid-row:2;margin-bottom:6px}.intro .links{grid-column:2;grid-row:3}.intro .lede{grid-column:1/-1;grid-row:4;margin-top:16px}.ch h3{font-size:21px}.life{--c:2}.rows li{grid-template-columns:64px minmax(0,1fr)}.rows .tag{grid-column:2}header{padding-top:28px}.sbtn{width:40px;height:40px;top:calc(50% - 20px)}}
+
+/* STORY: sticky stage, vertical scroll slides the prints sideways */
+.hs{position:relative;width:100vw;margin-left:calc(50% - 50vw)}
+#story{padding-top:0}
+.hsstick{position:sticky;overflow:hidden;display:flex;flex-direction:column;padding:28px 0 44px;box-sizing:border-box}
+.hshead{padding:0 max(calc((100vw - 760px)/2 + 16px),5vw);flex:none}
+.hshead .sub{margin-bottom:14px}
+.hstrack{flex:1;min-height:0;display:flex;align-items:center;gap:clamp(48px,7vw,110px);padding:0 max(5vw,24px) 0 max(calc((100vw - 760px)/2 + 16px),5vw);width:max-content;will-change:transform}
+.ch{display:flex;align-items:center;gap:clamp(24px,3vw,44px);padding:0;flex:none}
+.print{margin:0;flex:none;background:#fbfaf6;padding:14px 14px 0;box-shadow:0 1px 2px rgba(0,0,0,.12),0 12px 30px rgba(0,0,0,.18);transform:rotate(var(--tilt));border-radius:2px}
+.print img{display:block;height:max(240px,calc(100vh - var(--navh,53px) - 240px));width:auto;max-width:min(64vw,1100px);object-fit:cover;background:#ddd}
+.print figcaption{font:italic 15px/1.35 Literata,serif;color:#2a2d33;padding:10px 4px 12px;max-width:min(64vw,1100px);width:0;min-width:100%}
+.print figcaption small{display:block;font:12px/1.4 Inter,system-ui,sans-serif;font-style:normal;color:#7a7f88;margin-top:3px}
+.chtxt{width:min(340px,70vw);flex:none}
+.chn{font:600 12px Inter,system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+.chtxt .chmeta{margin:8px 0 4px}
+.chtxt p{font-size:16px;line-height:1.55;margin:6px 0 14px}
+.hsbar{position:absolute;left:max(calc((100vw - 760px)/2 + 16px),5vw);right:max(calc((100vw - 760px)/2 + 16px),5vw);bottom:22px;height:2px;background:var(--rule)}
+.hsbar span{display:block;height:100%;width:0;background:var(--n)}
+@media(max-width:700px){.hsstick{padding:16px 0 30px}.hstrack{align-items:flex-start;gap:40px}.ch{flex-direction:column;align-items:flex-start;gap:14px}.print{padding:10px 10px 0}.print img{height:max(110px,calc(100vh - var(--navh,75px) - 540px));max-width:78vw}.hshead h2{font-size:26px}.hshead .sub{margin-bottom:10px}.print{min-width:62vw}.print img{margin:0 auto}.print figcaption{max-width:78vw;font-size:12.5px;padding:7px 2px 8px}.print figcaption small{font-size:10.5px;margin-top:1px}.chtxt{width:80vw}.chtxt .chmeta{margin:4px 0 2px}.chtxt h3{font-size:19px}.chtxt p{font-size:14px;line-height:1.45;margin:4px 0 10px}.chtxt .built{gap:6px}.chtxt .pj{padding:6px 10px;font-size:12.5px}.chtxt .pj span{font-size:11.5px}.hsbar{bottom:12px}}
+@media(max-width:700px){.chtxt .built{display:none}}
+@media(max-width:700px) and (max-height:720px){.chtxt p{font-size:13px;line-height:1.4}.hshead .sub{display:none}.chtxt .chmeta{margin:2px 0 0}.chn{display:none}}
+@media(max-height:860px) and (min-width:701px){.chtxt p{font-size:15px;line-height:1.5}.chtxt .built{gap:6px}.chtxt .pj{padding:6px 10px;font-size:13px}.chtxt .pj span{font-size:12px}}
+@media(max-height:760px) and (min-width:701px){.chtxt .built{display:none}.chtxt p{font-size:14.5px}}
+
+/* PHONE: one-line nav, Story becomes a swipe strip of full-width prints */
+@media(max-width:700px){
+nav .wrap{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:18px;min-height:48px;-webkit-overflow-scrolling:touch}
+nav .wrap::-webkit-scrollbar{display:none}
+nav .me{font-size:15px;flex:none;margin-right:6px}
+nav a{flex:none}
+.hs{height:auto!important}
+.hsstick{position:static;height:auto!important;padding:0 0 6px!important;overflow:visible}
+.hshead{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:0 12px}
+.hshead .sub{display:block!important;flex-basis:100%;margin-bottom:12px}
+.swipe{display:inline-flex!important}
+.hstrack{width:auto;transform:none!important;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none;gap:14px!important;padding:12px 7vw 18px!important;align-items:flex-start!important}
+.hstrack::-webkit-scrollbar{display:none}
+.ch{scroll-snap-align:center;width:86vw;flex-direction:column;gap:14px}
+.print{min-width:0!important;width:100%;box-sizing:border-box;transform:rotate(calc(var(--tilt)*.45));padding:9px 9px 0!important}
+.print img{width:100%!important;height:auto!important;max-height:50vh;max-width:none!important;object-fit:cover;margin:0!important}
+.print figcaption{max-width:none!important;width:auto;min-width:0;font-size:13.5px!important;padding:8px 2px 10px!important}
+.print figcaption small{font-size:11.5px!important}
+.chtxt{width:100%!important}
+.chn{display:block!important}
+.chtxt p{font-size:15.5px!important;line-height:1.55!important}
+.chtxt .built{display:flex!important;gap:8px}
+.hsbar{position:relative;left:auto;right:auto;bottom:auto;margin:0 7vw 2px;order:1}.hstrack{order:2}
+}
+.swipe{display:none;align-items:center;gap:6px;font:500 13px Inter,system-ui,sans-serif;color:var(--mute)}
+
+/* STORY zoom viewer */
+.print img{cursor:zoom-in}
+.zv{position:fixed;inset:0;z-index:30;background:rgba(10,12,16,.94);display:grid;place-items:center;overflow:hidden;touch-action:none}
+.zv[hidden]{display:none}
+.zv img{max-width:94vw;max-height:88vh;display:block;cursor:zoom-in;transition:transform .28s ease;user-select:none;-webkit-user-drag:none}
+.zv.on img{cursor:zoom-out;transition:transform .28s ease,transform-origin .05s linear}
+.zvx{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:#10131a;font-size:22px;cursor:pointer}
+.zvhint{position:absolute;bottom:14px;left:0;right:0;margin:0;text-align:center;font:13px Inter,system-ui,sans-serif;color:rgba(255,255,255,.7)}
+@media(prefers-reduced-motion:reduce){.zv img{transition:none}}
+
+/* LIFE lightbox zoom */
+.lbimg{overflow:hidden;touch-action:none}
+.lbimg img{cursor:zoom-in;transition:transform .28s ease;user-select:none;-webkit-user-drag:none}
+.lbimg.on img{cursor:zoom-out;transition:transform .28s ease,transform-origin .05s linear}
+@media(prefers-reduced-motion:reduce){.lbimg img{transition:none}}
+
+/* smooth colour changes on links and buttons */
+a,nav a,.morebtn,.bl a,details.more summary{transition:color .35s ease,border-color .35s ease,background-color .35s ease,text-decoration-color .35s ease}
+/* LIFE: hover darkens the tile and shows the date in the middle */
+.life button::after{content:'';position:absolute;inset:0;background:rgba(10,12,16,0);transition:background-color .35s ease;pointer-events:none}
+.life button .dt{position:absolute;inset:0;display:grid;place-items:center;font:600 15px Inter,system-ui,sans-serif;letter-spacing:.02em;color:#fff;opacity:0;transition:opacity .35s ease;z-index:1;pointer-events:none;text-shadow:0 1px 3px rgba(0,0,0,.4)}
+@media(hover:hover){.life button:has(.dt):hover::after,.life button:has(.dt):focus-visible::after{background:rgba(10,12,16,.45)}.life button:hover .dt,.life button:focus-visible .dt{opacity:1}}
+.lbtxt #lbp{font:500 14px Inter,system-ui,sans-serif;color:var(--mute);margin:-2px 0 0}
+/* close button never covers the caption */
+.lbtxt h3{padding-right:46px}
+@media(max-width:700px){.lbtxt h3{padding-right:0}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="me" href="#top">IKTurkover</a>
+  <a href="#story">Story</a><a href="#publications">Publications</a><a href="#patents">Patents</a><a href="#awards">Awards</a><a href="#writing">Writing</a><a href="#life">Life</a>
+</div></nav>
+
+<main class="wrap" id="top">
+<header>
+  <div class="intro">
+    <div class="photo"><img src="img/portrait.webp" alt="Portrait of Ilhan Kaan Turkover" width="615" height="615"></div>
+    <div>
+      <h1>Ilhan Kaan Turkover</h1>
+      <p class="role">BSc MEng · Born June 2006 · Updated 3 December 2026</p>
+      <p class="lede">When I was a kid, my favorite thing was to come up with ambitious ideas and get them into existence.<br>It's still the same, just with a bit more experience.</p>
+      <div class="links">
+        <a href="#contact">Email</a><a href="https://linkedin.com/in/ilhan-kaan-turkover-726ba4212">LinkedIn</a><a href="https://mgma.space/p/ikt">Company Page</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="story">
+  <div class="hs" id="hs"><div class="hsstick"><div class="hshead"><h2>Builder story</h2>
+  <span class="swipe" aria-hidden="true">Swipe &#8594;</span><p class="sub">15 years of building, in phases.</p></div><div class="hstrack" id="chapters"></div><div class="hsbar"><span id="hsfill"></span></div></div></div>
+</section>
+
+<section id="publications">
+  <h2>Publications</h2>
+  <p class="sub">Conference papers.</p>
+  <div id="publist"></div>
+</section>
+
+<section id="patents">
+  <h2>Patents</h2>
+  <p class="sub">Three filings, two inventions.</p>
+  <ul class="rows" id="patlist"></ul>
+</section>
+
+<section id="awards">
+  <h2>Awards</h2>
+  <ul class="rows" id="awlist"></ul>
+  <details class="more"><summary>Earlier competitions</summary><ul class="rows" id="awmore"></ul></details>
+</section>
+
+<section id="writing">
+  <h2>Writing</h2>
+  <p class="sub">Notes from the bench and the road.</p>
+  <article class="essay">
+    <div>
+      <span class="k">Essay</span>
+      <h3><a href="https://mgma.space/e/thinking" style="color:inherit;text-decoration:none">Thinking</a></h3>
+      <a class="ui" href="https://mgma.space/e/thinking" style="font-size:14px;font-weight:500">Read the essay</a>
+    </div>
+    <div class="m think" id="essayart" role="img" aria-label="Illustration for the essay Thinking"></div>
+  </article>
+</section>
+
+<section id="life">
+  <h2>Life Gallery</h2>
+  <p class="sub">The rest of it: people, places, food, side quests.</p>
+  <div class="life" id="lifegrid"></div>
+  <div class="morebar"><button id="lifemore" class="morebtn">Load all</button></div>
+</section>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo" hidden>
+  <div class="lbin">
+    <div class="lbimg" id="lbimg"></div>
+    <div class="lbtxt"><h3 id="lbt"></h3><p id="lbp"></p><span class="k" id="lbk"></span><span class="k lbhint" id="lbhint"></span></div>
+    <button class="lbx" id="lbx" aria-label="Close">&#215;</button>
+    <button class="lbn lbprev" id="lbprev" aria-label="Previous">&#8592;</button>
+    <button class="lbn lbnext" id="lbnext" aria-label="Next">&#8594;</button>
+  </div>
+</div>
+
+<footer id="contact">
+  <p style="font-size:22px;line-height:1.3">On a mission to pioneer the next breakthrough innovations.</p>
+  <p>If you would like to collaborate or learn more, write to me: <a href="mailto:ilhan@mgma.space">ilhan@mgma.space</a></p>
+  <p class="k" style="margin-top:18px">Last updated 3 December 2026</p>
+</footer>
+</main>
+<div class="zv" id="zv" role="dialog" aria-modal="true" aria-label="Photo, zoomable" hidden><img id="zvimg" alt=""><button class="zvx" id="zvx" aria-label="Close">&#215;</button><p class="zvhint" id="zvhint">Click the photo to zoom in · Esc to close</p></div>
+
+<script>
+{
+const $=id=>document.getElementById(id);
+const rnd=seed=>{let s=seed*9301%2147483647||7;return()=>(s=s*16807%2147483647)/2147483647};
+
+// drawn placeholder art, one ink per piece
+const art=(kind,seed,ink)=>{
+  const r=rnd(seed),c=ink==='s'?'var(--s)':'var(--n)';let g='';
+  if(kind==='orbit'){for(let i=0;i<6;i++){g+=`<ellipse cx="200" cy="150" rx="${60+i*24}" ry="${22+i*10}" transform="rotate(${-18+r()*10} 200 150)" fill="none" stroke="${c}" stroke-opacity="${.25+i*.1}"/>`}g+=`<circle cx="200" cy="150" r="26" fill="${c}"/>`;for(let i=0;i<5;i++)g+=`<rect x="${60+r()*280}" y="${50+r()*200}" width="10" height="10" fill="var(--ink)"/>`}
+  else if(kind==='grid'){for(let x=0;x<12;x++)for(let y=0;y<9;y++){const o=r();g+=`<rect x="${20+x*31}" y="${12+y*31}" width="24" height="24" rx="2" fill="${c}" fill-opacity="${o>.6?.85:o*.25}"/>`}}
+  else if(kind==='wave'){for(let i=0;i<14;i++){let d='M0 150';const a=10+i*6,f=.01+r()*.02,p=r()*6;for(let x=0;x<=400;x+=10)d+=` L${x} ${150+Math.sin(x*f+p)*a}`;g+=`<path d="${d}" fill="none" stroke="${c}" stroke-opacity="${.15+i*.05}" stroke-width="1.4"/>`}}
+  else if(kind==='drone'){g+=`<path d="M40 170 L360 150 L360 160 L40 182Z" fill="${c}"/><path d="M170 160 L250 70 L275 72 L215 158Z" fill="${c}" fill-opacity=".7"/><path d="M175 158 L240 240 L262 240 L215 160Z" fill="${c}" fill-opacity=".5"/>`;for(let i=0;i<7;i++)g+=`<line x1="${30+i*12}" y1="${120+i*10}" x2="${-20+i*12}" y2="${124+i*10}" stroke="var(--ink)" stroke-opacity=".35"/>`}
+  else{for(let i=0;i<9;i++){const k=(i-4)*18;g+=`<path d="M120 150 C 160 ${150-90-k*2}, 240 ${150-90-k*2}, 280 150 C 240 ${150+90+k*2}, 160 ${150+90+k*2}, 120 150" fill="none" stroke="${c}" stroke-opacity="${.2+Math.abs(k)/120}"/>`}g+=`<rect x="92" y="122" width="56" height="56" fill="var(--ink)"/><rect x="252" y="122" width="56" height="56" fill="var(--ink)"/>`}
+  return `<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="300" fill="var(--soft)"/>${g}</svg>`;
+};
+const thinkArt=()=>{const r=rnd(77);let g='';
+  for(let i=0;i<22;i++){const y0=20+r()*260,c1=40+r()*90,cy=y0+(r()-.5)*120,col=i%3?'var(--s)':'var(--n)';
+    g+=`<path class="tl" d="M-10 ${y0.toFixed(0)} C ${c1.toFixed(0)} ${cy.toFixed(0)}, 150 ${(150+(y0-150)*.35).toFixed(0)}, 200 150" fill="none" stroke="${col}" stroke-opacity="${(.25+r()*.5).toFixed(2)}" stroke-width="1.2" style="animation-delay:${(-r()*3).toFixed(2)}s"/>`}
+  g+=`<ellipse cx="200" cy="150" rx="10" ry="46" fill="none" stroke="var(--ink)" stroke-width="1.5"/><circle cx="200" cy="150" r="4" fill="var(--n)"/>`;
+  g+=`<path d="M204 150 C 260 150, 300 150, 410 150" fill="none" stroke="var(--n)" stroke-width="2.4"/>`;
+  for(let i=1;i<4;i++)g+=`<path d="M210 ${150-i*3} C 270 ${150-i*12}, 330 ${150-i*12}, 410 ${150-i*12}" fill="none" stroke="var(--n)" stroke-opacity="${.5-i*.12}" stroke-width="1"/><path d="M210 ${150+i*3} C 270 ${150+i*12}, 330 ${150+i*12}, 410 ${150+i*12}" fill="none" stroke="var(--n)" stroke-opacity="${.5-i*.12}" stroke-width="1"/>`;
+  return `<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="300" fill="var(--soft)"/>${g}</svg>`};
+const media=(kind,seed,ink)=>`<div class="m">${art(kind,seed,ink)}</div>`;
+
+$('essayart').innerHTML=thinkArt();
+// STORY zoom: click a print to open it large; click the photo to zoom in where you clicked, move to look around, click again to zoom out
+{const zv=$('zv'),zi=$('zvimg'),hint=$('zvhint');let on=false,last=null,S=2.6;
+ const touch=matchMedia('(pointer:coarse)').matches;hint.textContent=touch?'Tap to zoom in, drag to look around, tap again to zoom out':'Click to zoom in, move to look around, click again to zoom out · Esc to close';
+ const origin=e=>{const r=zi.getBoundingClientRect();const x=Math.min(100,Math.max(0,(e.clientX-r.left)/r.width*100)),y=Math.min(100,Math.max(0,(e.clientY-r.top)/r.height*100));zi.style.transformOrigin=`${x}% ${y}%`};
+ const set=v=>{on=v;zv.classList.toggle('on',v);zi.style.transform=v?`scale(${S})`:''};
+ const open=img=>{last=document.activeElement;zi.src=img.dataset.zoom||img.currentSrc;zi.alt=img.alt;set(false);zi.style.transformOrigin='50% 50%';zv.hidden=false;document.body.style.overflow='hidden';$('zvx').focus()};
+ const close=()=>{zv.hidden=true;set(false);document.body.style.overflow='';last&&last.focus()};
+ $('chapters').addEventListener('click',e=>{const img=e.target.closest('.print img:not(.bg)');if(img)open(img)});
+ zi.addEventListener('click',e=>{e.stopPropagation();if(!on)origin(e);set(!on)});
+ zv.addEventListener('pointermove',e=>{if(on&&(e.pointerType==='mouse'||e.buttons))origin(e)});
+ zv.addEventListener('click',e=>{if(e.target===zv)close()});
+ $('zvx').onclick=close;
+ document.addEventListener('keydown',e=>{if(zv.hidden)return;if(e.key==='Escape')close();if(e.key==='+'||e.key==='=')set(true);if(e.key==='-')set(false)});}
+
+// portrait matches the text beside it (on phones the bio moves below, so it matches name, role and links)
+{const intro=document.querySelector('.intro'),ph=intro.querySelector('.photo'),h1=intro.querySelector('h1'),role=intro.querySelector('.role'),links=intro.querySelector('.links');
+ const fit=()=>{end=links.getBoundingClientRect().bottom;intro.style.setProperty('--ph',Math.round(end-h1.getBoundingClientRect().top)+'px')};
+ fit();addEventListener('resize',fit);addEventListener('load',fit);document.fonts&&document.fonts.ready.then(fit);}
+
+
+// chapters: slides are real photos {src,cap,fit} or drawn placeholders [kind,seed,ink,cap]
+const chapters=[
+ {ph:'Curiosity',y:'<2021',l:'Istanbul, Türkiye',t:'Ideas that had to exist',p:'Long before any lab, there was a habit: think of something too big, then try to build it anyway. In December 2020 that habit got a name, when a few friends and I started the MagnetMode Team. A year later our flying car design reached the TEKNOFEST national finals.',
+  s:[{src:'img/story/childhood.jpg',w:1012,h:1800,cap:'Showing my grandmother the LEGO city I had built.',fit:'contain'}],
+  pj:[['MagnetMode Team','Co-founder, leader · 2020 – 2024']]},
+ {ph:'Discipline',y:'2022–2025',l:'Istanbul, Türkiye',t:'Three months in a rented physics lab',p:'In 11th grade our school let us "rent" its physics lab for three months. We turned it into a workshop and built a superconductivity-based launch system for aircraft: a magnetic accelerator meant to let combat drones take off with less fuel, longer endurance and shorter runways. It became a national physics award and our first patents.',
+  s:[{src:'img/story/istanbul.jpg',w:1600,h:1200,cap:'Me (centre) and co-founder Osman Kaan Ezgu (left), mid-build. Every bench is a different subsystem.',by:'Gurkan Eren Turan'}],
+  pj:[['Magnetic accelerator for UCAV flight endurance','11/2023 – 06/2024'],['Floating magnetic accelerator for naval frigates','01/2025 – 06/2025'],['AI-powered runway platform for UCAVs and UAVs','01/2025 – 12/2025']]},
+ {ph:'Ambition',y:'2025–2026',l:'Turin, Italy',t:'Turin, and a turn toward orbit',p:'In 2025 I moved to Turin to study mechanical engineering at Politecnico di Torino. Within weeks the questions had changed altitude: what if a satellite could be built like that LEGO city, snapped together, rearranged and upgraded after launch instead of thrown away? That question became GroupSat. In February 2026 a small team formed around it, Gurkan flew in from Istanbul, and our first space papers followed.',
+  s:[{src:'img/story/turin.jpg',w:1012,h:1800,cap:'Early weeks at our new i3p office. Gurkan had just arrived in Italy.',fit:'contain',by:'Ilhan Kaan Turkover'}],
+  pj:[['GroupSat in-orbit upgradable hosting platform','01/2026 – present'],['Programmable pulse-power architecture','12/2025 – present']]},
+ {ph:'Velocity',y:'2026',l:'San Francisco, US',t:'Bringing it to San Francisco',p:'In November 2026 three of us packed the last electronics into our bags and flew to San Francisco, to Founders Inc at Fort Mason. In just 20 days, in a shared hardware lab, we built our full 6U CubeSat prototype: a robotic arm learned to pick parts, coils pushed a mover across a test bed, a solar array unfolded on command. Then we packed it all back into our bags and flew home to keep building.',
+  s:[{src:'img/story/sf.jpg',w:1800,h:1350,cap:'Prototype update: solar array deployed.',by:'Ilhan Kaan Turkover'}],
+  pj:[]}
+];
+const pin='<svg width="11" height="14" viewBox="0 0 11 14" aria-hidden="true"><path d="M5.5 0C2.5 0 0 2.4 0 5.4 0 9.4 5.5 14 5.5 14S11 9.4 11 5.4C11 2.4 8.5 0 5.5 0Zm0 7.4a2 2 0 1 1 0-4 2 2 0 0 1 0 4Z" fill="currentColor"/></svg>';
+const print=(x,loc,i)=>`<figure class="print" style="--tilt:${[-1.4,1.1,-0.8,1.3][i%4]}deg"><img src="${x.src.replace('.jpg','-1400.webp')}" srcset="${x.src.replace('.jpg','-800.webp')} 800w, ${x.src.replace('.jpg','-1400.webp')} 1400w" sizes="(max-width:700px) 86vw, 60vw" data-zoom="${x.src.replace('.jpg','-2400.webp')}" width="${x.w}" height="${x.h}" alt="${x.cap}" decoding="async"${i===0?' fetchpriority="high"':''}><figcaption>${x.cap}<small>${[x.loc||loc,x.by?'Photo: '+x.by:''].filter(Boolean).join(' · ')}</small></figcaption></figure>`;
+$('chapters').innerHTML=chapters.map((c,i)=>`<article class="ch">${print(c.s[0],c.l,i)}
+  <div class="chtxt"><span class="chn">Phase ${['I','II','III','IV'][i]}: ${c.ph}</span><div class="chmeta"><span class="yr">${c.y}</span><h3>${c.t}</h3><span class="loc">${pin}${c.l}</span></div><p>${c.p}</p>
+  ${c.pj.length?`<div class="built">${c.pj.map(p=>`<div class="pj"><b>${p[0]}</b><span>${p[1]}</span></div>`).join('')}</div>`:''}</div></article>`).join('');
+// vertical scroll drives the horizontal track
+{const hs=$('hs'),st=hs.firstElementChild,tr=$('chapters'),fill=$('hsfill'),phone=matchMedia('(max-width:700px)');let max=0;
+ const size=()=>{const top=document.querySelector('nav').offsetHeight;document.documentElement.style.setProperty('--navh',top+'px');
+  if(phone.matches){hs.style.height=st.style.height=st.style.top=tr.style.transform='';swipe();return}
+  st.style.top=top+'px';st.style.height=`calc(100vh - ${top}px)`;max=Math.max(0,tr.scrollWidth-st.clientWidth);hs.style.height=`calc(100vh - ${top}px + ${max}px)`;move()};
+ const move=()=>{if(phone.matches)return;const r=hs.getBoundingClientRect(),top=parseFloat(st.style.top)||0;const p=max?Math.min(1,Math.max(0,(top-r.top)/max)):0;tr.style.transform=`translate3d(${-p*max}px,0,0)`;fill.style.width=(p*100)+'%'};
+ const swipe=()=>{const m=tr.scrollWidth-tr.clientWidth;fill.style.width=(m>0?(tr.scrollLeft/m)*100:0)+'%'};
+ tr.addEventListener('scroll',()=>{if(phone.matches)swipe()},{passive:true});
+ addEventListener('scroll',move,{passive:true});addEventListener('resize',size);addEventListener('load',size);phone.addEventListener('change',size);size();}
+
+const pubs=[
+ ['wave',32,'s','Programmable Pulse-Power Architecture for Multi-Purpose, High-Power Space Missions','Co-author','International Astronautical Congress (IAC), International Astronautical Federation','https://dl.iafastro.directory/event/IAC-2026/paper/109560/','Paper','2026'],
+ ['orbit',31,'n','An Analysis on the Contribution of Robotic Manipulation to Space Beaming Applications','Lead author','International Symposium on Artificial Intelligence, Robotics and Automation in Space (i-SAIRAS)','https://www.esa.int/articles/i-sairas','Paper','2026']
+];
+$('publist').innerHTML=pubs.map(p=>`<div class="pub">${media(p[0],p[1],p[2])}<div><h3>${p[3]}</h3><p>${p[4]}</p><p class="venue">${p[5]}, ${p[8]}</p><div class="bl"><a href="${p[6]}" target="_blank" rel="noopener">${p[7]}</a></div></div></div>`).join('');
+
+const pats=[
+ ['2025','Thrust and Levitation','WO 2025/259238 · World Intellectual Property Organization (PCT) · lead inventor','WIPO'],
+ ['2024','Thrust and Levitation','TR 2024/006527 · Turkish Patent and Trademark Office','TR'],
+ ['2024','Relay System Adaptable to Any Configuration','TR 2024/013298 · Turkish Patent and Trademark Office · co-inventor','TR']
+];
+$('patlist').innerHTML=pats.map(p=>`<li><span class="yr">${p[0]}</span><span class="what">${p[1]}<small>${p[2]}</small></span><span class="tag">${p[3]}</span></li>`).join('');
+
+const row=p=>`<li><span class="yr">${p[0]}</span><span class="what">${p[4]?`<a href="${p[4]}">${p[1]}</a>`:p[1]}<small>${p[2]}</small></span><span class="tag">${p[3]}</span></li>`;
+$('awlist').innerHTML=[
+ ['2026','Pre-incubation with ESA BIC','Telespazio x Leonardo Technology Contest (#T-TeC), for work on future orbital infrastructure systems','International','https://www.telespazio.com/en/innovation/-t-tec-open-innovation'],
+ ['','DeepTech Pioneer in Aerospace, top 50 globally','Hello Tomorrow, for innovations across magnetism and electronics','International','https://hello-tomorrow.org/deep-tech-pioneers/'],
+ ['','International finalist, representing Türkiye','ActInSpace hackathon by ESA and CNES, for plug-and-play satellite architectures','International','https://actinspace.org'],
+ ['2024','National Physics Incentive Award (2204-A)','TÜBİTAK, for a magnetic accelerator for UCAVs; also Physics Championship Award, İstanbul-Asya regional finals','National','https://tubitak.gov.tr/tr/yarismalar/2204-lise-ogrencileri-arastirma-projeleri-yarismasi']
+].map(row).join('');
+$('awmore').innerHTML=[
+ ['2023','Smart Transportation, 4th place','TEKNOFEST, fast personal intercity transport','National','https://www.teknofest.org/en/'],
+ ['2021','Flying Car Design, national finalist','TEKNOFEST','National','https://www.teknofest.org/en/']
+].map(row).join('');
+
+
+// Life grid + lightbox
+const life=[["30f", "The mover electronics, layer by layer", 0, "", "24 Nov 2026"], ["18", "Technical visit to Thales Alenia Space, where I met Kuzey", 0, "w", "6 Mar 2026"], ["14c", "Waiting for the flight to Turin, to move there", 0, "t", "c. Nov 2025"], ["09j", "TUBITAK regional finals, where we went on to win the physics championship", 0, "w", "c. Mar 2024"], ["01", "Grandfather teaching me and my sister", 0, "b", ""], ["14a", "Days before the move, signing the patent agreement with Osman and Gurkan", 0, "", "c. Nov 2025"], ["07a", "Sketches for a patent application", 0, "t", "5 Jul 2024"], ["20", "Bordeaux hotel room during ActInSpace, watching the Artemis II flight", 0, "b", "1 Apr 2026"], ["32c", "Packing the prototype to fly it home", 0, "w", "30 Nov 2026"], ["14h", "First week in Turin: a giant pizza with my aunt", 0, "t", "c. Nov 2025"], ["09i", "The launcher, finished, with its 3D-printed aircraft", 0, "b", "c. 2024"], ["05b", "Working on our magnetically flying car at TEKNOFEST national finals", 0, "b", "c. 2023"], ["27a", "The moment we arrived in SF, Elisa and Kuzey behind", 0, "w", "5 Nov 2026"], ["17", "Me having a hard time handling multiple tasks", 0, "t", "c. 2026"], ["09d", "Inside the launcher: power, control and drive bays", 0, "w", "c. 2024"], ["04", "Venice, first time abroad, 10th grade", 0, "t", "c. 2022"], ["14b", "Studying for the PoliTo exam during a flight", 0, "", "c. 2025"], ["22a", "Croissant on our first day in Rimini, for the ASI hackathon", 0, "t", "23 Sep 2026"], ["10", "Classmates celebrating us after TUBITAK regionals", 0, "", "c. 2024"], ["16", "Working and eating pizza in the dorm room", 0, "t", "17 Feb 2026"], ["30g", "Building the coil set", 0, "b", "24 Nov 2026"], ["13a", "High school graduation", 0, "w", "c. 2025"], ["07", "The physics lab rental note, a few days that became 3 months", 0, "", "5 Apr 2024"], ["22c", "First day in Venice, for Space Meetings Veneto", 0, "", "12 May 2026"], ["15", "The Po river at sunset, Turin", 0, "", "30 Nov 2025"], ["09b", "Superconductor levitation force, measured on a scale", 1, "", "c. 2024"], ["23e", "My desk at our Turin office, the 2029 mission on screen", 0, "", "15 Oct 2026"], ["05", "The team at the flying car congress, first week of 10th grade", 0, "w", "c. Sep 2022"], ["28", "Passing by YC HQ", 0, "t", "8 Nov 2026"], ["00b", "Me with a LEGO box I had sketched", 0, "", "c. Nov 2013"], ["14f", "The first GroupSat sketch", 0, "w", "30 Jan 2026"], ["29b", "A donut with a Golden Gate view", 0, "t", "20 Nov 2026"], ["02", "Kid me on a boat, Bosphorus behind", 0, "t", ""], ["19", "Technical visit to CERN", 0, "", "8 May 2026"], ["13", "Agreement with Gurkan the day before the university exam", 0, "t", "c. Jun 2025"], ["30", "Street tacos with other Founders Inc founders", 0, "w", "c. Nov 2026"], ["01a", "Kid me drafting some sketches", 0, "", ""], ["20a", "Last prep before the T-TeC pitch in Bordeaux, which won ESA BIC pre-incubation", 0, "w", "1 Apr 2026"], ["16a", "The i3p event where I met Elisa, right in front of me", 0, "t", "11 Feb 2026"], ["32d", "Solar array deployed (1-second clip)", 1, "t", "19 Nov 2026"], ["09g", "MagnetMode Motherboard V1.0, our first PCB", 0, "w", "c. 2024"], ["29", "Me with the Golden Gate", 0, "", "8 Nov 2026"], ["22", "Space Meetings Veneto last day, Elisa jumping", 0, "", "12 May 2026"], ["32e", "Prototype update, solar array deployed, 2", 0, "", "c. Nov 2026"], ["09e", "The finished launcher: track, shuttle, coils and power bay", 0, "", "c. 2024"], ["23c", "Kuzey and Gurkan at our hardware lab in Italy (i3p)", 0, "b", "28 Oct 2026"], ["31", "Ferry Building with Elisa and Kuzey", 0, "", "c. Nov 2026"], ["03a", "A cat trying to eat me", 0, "w", ""], ["11a", "Presenting the project in Ordu", 0, "b", "30 Jul 2022"], ["29c", "First NYC pizza at Tony's Pizza, with co-founder Elisa", 0, "w", "7 Nov 2026"], ["06", "First time in the newspapers, grandfather found it", 0, "t", "c. 2024"], ["17a", "First meeting with the Italy core team, Kuzey and Elisa, at Toolbox", 0, "t", "18 Mar 2026"], ["26", "Panettone with the co-founders, the night before the SF flights", 0, "", "2 Nov 2026"], ["09f", "Coils firing in sequence", 1, "t", "c. 2024"], ["14", "Last time passing the Bosphorus before the move", 0, "t", "13 Nov 2025"], ["29a", "Road trip to the Golden Gate, first Waymo ride", 0, "", "8 Nov 2026"], ["09a", "Giving a talk at TUBITAK regionals, where we won the physics championship", 0, "b", "5 Mar 2024"], ["04a", "Flying car congress, we volunteered and saved thousands in registration fees", 0, "", "c. 2022"], ["23d", "First weeks in our i3p hardware lab", 0, "w", "23 Oct 2026"], ["07d", "Linear induction motor prototype, hand-wound", 0, "b", "c. 2024"], ["14d", "First day in Turin", 0, "b", "15 Nov 2025"], ["30h", "Bench test: arm, docking tile, power supply and code", 0, "w", "24 Nov 2026"], ["08c", "Preparing the superconductivity experiment with Gurkan", 0, "", "c. 2024"], ["03", "Eating pizza, my favorite food, sister on the left", 0, "", ""], ["16b", "Christmas tree at PoliTo", 0, "", "17 Dec 2025"], ["23", "Luzern chapel bridge, in town for the GOIS conference", 0, "w", "25 Jun 2026"], ["12a", "Magwa watch, first prototype", 0, "", "22 Oct 2025"], ["07b", "Hand sketch: linear synchronous motor with 8-shaped coils", 0, "t", "c. 2024"], ["23b", "Working at our i3p office, Elisa and Kuzey visible", 0, "", "16 Oct 2026"], ["12", "Wearing the first prototype of our Magwa watch, a side quest", 0, "t", "22 Oct 2025"], ["08b", "First working rig: coil array, relays and the scope reading it", 0, "w", "29 Dec 2023"], ["27", "Heathrow, first A380 flight, with Elisa and Kuzey", 0, "b", "c. Nov 2026"], ["13c", "My notebooks and files full of project information, worth billions", 0, "w", "17 Apr 2025"], ["09", "The superconductor flying in our prototype", 0, "", "26 Feb 2024"], ["22b", "Ferrari Museum in Maranello after the ASI hackathon", 0, "t", "26 Sep 2026"], ["13b", "First day at our new office in Istanbul, Teknopark", 0, "", "29 Dec 2025"], ["05a", "With a former Minister of Technology of Turkey", 0, "", "c. 2022"], ["24", "Prepping for the i-SAIRAS congress: colleague Yagizali rehearses his talk", 0, "w", "29 Oct 2026"], ["08d", "Superconductor levitating 11 mm, measured", 0, "w", "c. 2024"], ["21", "Flight from Bordeaux to Istanbul, the Alps below", 0, "", "3 Apr 2026"], ["05d", "The day before TEKNOFEST finals, last touches", 0, "", "c. 2023"], ["25", "About to present to PoliTo DET and Prof. Garello, with Gurkan and Elisa", 0, "t", "21 Oct 2026"], ["14e", "First time at PoliTo, in front of the i3p office that later became ours", 0, "t", "c. Nov 2025"], ["09h", "The superconductor flying across the magnetic track", 0, "", "c. 2024"], ["14g", "Signing the patent share agreement with the co-founders", 0, "", "10 Nov 2025"], ["10a", "TUBITAK national finals, physics incentive award, with Gurkan and Osman", 0, "w", "c. 2024"], ["06a", "Technical visit to Turkish Technic (THY)", 0, "w", "c. 2022"], ["11", "Exhibiting at Take Off Istanbul, Gurkan shows the company name", 0, "", "10 Dec 2025"]];
+// 4 batches: first shown, 3 presses reveal the rest; tile size follows the photo (big, wide, tall, square)
+const BATCH=Math.ceil(life.length/4);let shown=BATCH;
+$('lifegrid').innerHTML=life.map((l,i)=>`<button class="" data-i="${i}" aria-label="${l[1]}"><img src="img/life/t/${l[0]}.webp" alt="" loading="lazy">${l[4]?`<span class="dt">${l[4]}</span>`:''}${l[2]?'<span class="play" aria-hidden="true"></span>':''}</button>`).join('');
+const lifeBtns=[...$('lifegrid').children],moreBtn=$('lifemore');
+
+// every set ends on one straight line: simulate the grid's dense placement and nudge tile sizes in each set until no cell is empty
+const SP={'':[1,1],w:[2,1],t:[1,2],b:[2,2]},ALT={'':['w','t'],w:['','b'],t:['','b'],b:['w','t']};
+const holes=(sz,n,C)=>{const g=[];let rows=0;const free=(r,c,w,h)=>{if(c+w>C)return false;for(let y=r;y<r+h;y++)for(let x=c;x<c+w;x++)if(g[y]&&g[y][x])return false;return true};
+ for(let i=0;i<n;i++){let[w,h]=SP[sz[i]];w=Math.min(w,C);let done=false;for(let r=0;!done;r++)for(let c=0;c<C&&!done;c++)if(free(r,c,w,h)){for(let y=r;y<r+h;y++){g[y]=g[y]||[];for(let x=c;x<c+w;x++)g[y][x]=1}rows=Math.max(rows,r+h);done=true}}
+ let e=0;for(let y=0;y<rows;y++)for(let x=0;x<C;x++)if(!(g[y]&&g[y][x]))e++;return e};
+const layout=C=>{const sz=life.map(l=>l[3]);for(let s=0;s<life.length;s+=BATCH){const e=Math.min(life.length,s+BATCH);let cur=holes(sz,e,C),guard=0;
+  while(cur>0&&guard++<60){let best=null;for(let i=e-1;i>=s;i--)for(const a of ALT[sz[i]]){const o=sz[i];sz[i]=a;const v=holes(sz,e,C);sz[i]=o;if(v<cur&&(!best||v<best.v))best={i,a,v}}if(!best)break;sz[best.i]=best.a;cur=best.v}}
+ lifeBtns.forEach((b,i)=>b.className=sz[i]+(i>=shown?' off':''))};
+let lastC=0;const relayout=()=>{const C=getComputedStyle($('lifegrid')).gridTemplateColumns.split(' ').length;if(C!==lastC){lastC=C;layout(C)}};
+addEventListener('resize',relayout);
+const applyShown=()=>{lifeBtns.forEach((b,i)=>b.classList.toggle('off',i>=shown));moreBtn.textContent=shown>=life.length?'Collapse':'Load all'};
+relayout();
+moreBtn.onclick=()=>{if(shown>=life.length){shown=BATCH;applyShown();$('life').scrollIntoView({behavior:'smooth'})}else{shown=life.length;applyShown()}};
+applyShown();
+const lb=$('lb');let cur=0,last=null;
+const show=i=>{cur=(i+shown)%shown;const l=life[cur];$('lbimg').innerHTML=l[2]?`<video src="img/life/f/${l[0]}.mp4" autoplay muted loop playsinline controls></video>`:`<img src="img/life/f/${l[0]}.webp" alt="${l[1]}">`;$('lbt').textContent=l[1];$('lbp').textContent=l[4]||'';$('lbk').textContent='';$('lbhint').textContent=l[2]?'':(matchMedia('(pointer:coarse)').matches?'Tap the photo to zoom in, drag to look around.':'Click the photo to zoom in, move to look around.')};
+const open=i=>{last=document.activeElement;show(i);lb.hidden=false;document.body.style.overflow='hidden';$('lbx').focus()};
+const close=()=>{lb.hidden=true;$('lbimg').innerHTML='';document.body.style.overflow='';last&&last.focus()};
+$('lifegrid').addEventListener('click',e=>{const b=e.target.closest('button');if(b)open(+b.dataset.i)});
+$('lbx').onclick=close;$('lbprev').onclick=()=>show(cur-1);$('lbnext').onclick=()=>show(cur+1);
+lb.addEventListener('click',e=>{if(e.target===lb)close()});
+document.addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1)});
+
+// LIFE zoom: same behaviour as Story, inside the lightbox (photos only, not videos)
+{const box=$('lbimg');let on=false;const S=2.6;
+ const img=()=>box.querySelector('img');
+ const origin=e=>{const i=img();if(!i)return;const r=i.getBoundingClientRect();i.style.transformOrigin=`${Math.min(100,Math.max(0,(e.clientX-r.left)/r.width*100))}% ${Math.min(100,Math.max(0,(e.clientY-r.top)/r.height*100))}%`};
+ const set=v=>{const i=img();on=v&&!!i;box.classList.toggle('on',on);if(i)i.style.transform=on?`scale(${S})`:''};
+ box.addEventListener('click',e=>{if(e.target.tagName!=='IMG')return;e.stopPropagation();if(!on)origin(e);set(!on)});
+ box.addEventListener('pointermove',e=>{if(on&&(e.pointerType==='mouse'||e.buttons))origin(e)});
+ new MutationObserver(()=>{on=false;box.classList.remove('on')}).observe(box,{childList:true});
+ document.addEventListener('keydown',e=>{if($('lb').hidden)return;if(e.key==='+'||e.key==='=')set(true);if(e.key==='-')set(false)});}
+
+}
+</script>
+</body>
+</html>
