@@ -372,8 +372,7 @@ const chapters=[
 const pin='<svg width="11" height="14" viewBox="0 0 11 14" aria-hidden="true"><path d="M5.5 0C2.5 0 0 2.4 0 5.4 0 9.4 5.5 14 5.5 14S11 9.4 11 5.4C11 2.4 8.5 0 5.5 0Zm0 7.4a2 2 0 1 1 0-4 2 2 0 0 1 0 4Z" fill="currentColor"/></svg>';
 const print=(x,loc,i)=>`<figure class="print" style="--tilt:${[-1.4,1.1,-0.8,1.3][i%4]}deg"><img src="${x.src.replace('.jpg','-1400.webp')}" srcset="${x.src.replace('.jpg','-800.webp')} 800w, ${x.src.replace('.jpg','-1400.webp')} 1400w" sizes="(max-width:700px) 86vw, 60vw" data-zoom="${x.src.replace('.jpg','-2400.webp')}" width="${x.w}" height="${x.h}" alt="${x.cap}" decoding="async"${i===0?' fetchpriority="high"':''}><figcaption>${x.cap}<small>${[x.loc||loc,x.by?'Photo: '+x.by:''].filter(Boolean).join(' · ')}</small></figcaption></figure>`;
 $('chapters').innerHTML=chapters.map((c,i)=>`<article class="ch">${print(c.s[0],c.l,i)}
-  <div class="chtxt"><span class="chn">Phase ${['I','II','III','IV'][i]}: ${c.ph}</span><div class="chmeta"><span class="yr">${c.y}</span><h3>${c.t}</h3><span class="loc">${pin}${c.l}</span></div><p>${c.p}</p>
-  ${c.pj.length?`<div class="built">${c.pj.map(p=>`<div class="pj"><b>${p[0]}</b><span>${p[1]}</span></div>`).join('')}</div>`:''}</div></article>`).join('');
+  <div class="chtxt"><span class="chn">Phase ${['I','II','III','IV'][i]}: ${c.ph}</span><div class="chmeta"><span class="yr">${c.y}</span><h3>${c.t}</h3><span class="loc">${pin}${c.l}</span></div><p>${c.p}</p></div></article>`).join('');
 // vertical scroll drives the horizontal track
 {const hs=$('hs'),st=hs.firstElementChild,tr=$('chapters'),fill=$('hsfill'),phone=matchMedia('(max-width:700px)');let max=0;
  const size=()=>{const top=document.querySelector('nav').offsetHeight;document.documentElement.style.setProperty('--navh',top+'px');
