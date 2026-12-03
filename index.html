@@ -42,6 +42,12 @@ nav .wrap{display:flex;gap:4px 18px;flex-wrap:wrap;align-items:center;min-height
 nav a{color:var(--ink);text-decoration:none;padding:6px 0}
 nav a:hover{color:var(--n)}
 nav .me{font:600 16px Literata,serif;margin-right:auto}
+nav .menu{display:contents}
+.navbtn{display:none;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;margin-right:-10px;padding:0 10px;background:none;border:0;cursor:pointer}
+.navbtn span{display:block;height:2px;background:var(--ink);border-radius:1px;transition:transform .25s ease,opacity .2s ease}
+nav.open .navbtn span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+nav.open .navbtn span:nth-child(2){opacity:0}
+nav.open .navbtn span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
 header{padding:44px 0 20px}
 .intro{display:grid;grid-template-columns:var(--ph,140px) minmax(0,1fr);gap:28px;align-items:start}
 .intro .photo{width:var(--ph,140px)}
@@ -165,10 +171,13 @@ footer p{margin:0 0 8px;max-width:60ch}
 
 /* PHONE: one-line nav, Story becomes a swipe strip of full-width prints */
 @media(max-width:700px){
-nav .wrap{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:18px;min-height:48px;-webkit-overflow-scrolling:touch}
-nav .wrap::-webkit-scrollbar{display:none}
-nav .me{font-size:15px;flex:none;margin-right:6px}
-nav a{flex:none}
+nav .wrap{flex-wrap:nowrap;min-height:52px;position:relative}
+nav .me{font-size:16px}
+nav .navbtn{display:flex}
+nav .menu{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;background:var(--bg);border-bottom:1px solid var(--rule);box-shadow:0 14px 24px rgba(0,0,0,.08);padding:6px 0 10px}
+nav.open .menu{display:flex}
+nav .menu a{padding:13px max(5vw,20px);font-size:16px;border-top:1px solid color-mix(in srgb,var(--rule) 60%,transparent)}
+nav .menu a:first-child{border-top:0}
 .hs{height:auto!important}
 .hsstick{position:static;height:auto!important;padding:0 0 6px!important;overflow:visible}
 .hshead{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:0 12px}
@@ -220,7 +229,8 @@ a,nav a,.morebtn,.bl a,details.more summary{transition:color .35s ease,border-co
 <body>
 <nav><div class="wrap">
   <a class="me" href="#top">IKTurkover</a>
-  <a href="#story">Story</a><a href="#publications">Publications</a><a href="#patents">Patents</a><a href="#awards">Awards</a><a href="#writing">Writing</a><a href="#life">Life</a>
+  <button class="navbtn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navmenu"><span></span><span></span><span></span></button>
+  <div class="menu" id="navmenu"><a href="#story">Story</a><a href="#publications">Publications</a><a href="#patents">Patents</a><a href="#awards">Awards</a><a href="#writing">Writing</a><a href="#life">Life</a></div>
 </div></nav>
 
 <main class="wrap" id="top">
@@ -443,6 +453,8 @@ document.addEventListener('keydown',e=>{if(lb.hidden)return;if(e.key==='Escape')
 }
 
 document.querySelectorAll('a[href^="http"]').forEach(a=>{a.target='_blank';a.rel='noopener'});
+
+{const nv=document.querySelector('nav'),bt=nv.querySelector('.navbtn');const set=o=>{nv.classList.toggle('open',o);bt.setAttribute('aria-expanded',o)};bt.onclick=()=>set(!nv.classList.contains('open'));nv.querySelectorAll('.menu a').forEach(a=>a.addEventListener('click',()=>set(false)));document.addEventListener('click',e=>{if(!nv.contains(e.target))set(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});}
 </script>
 </body>
 </html>
