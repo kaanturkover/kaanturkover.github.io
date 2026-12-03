@@ -160,6 +160,9 @@ footer p{margin:0 0 8px;max-width:60ch}
 @media(max-height:860px) and (min-width:701px){.chtxt p{font-size:15px;line-height:1.5}.chtxt .built{gap:6px}.chtxt .pj{padding:6px 10px;font-size:13px}.chtxt .pj span{font-size:12px}}
 @media(max-height:760px) and (min-width:701px){.chtxt .built{display:none}.chtxt p{font-size:14.5px}}
 
+/* TABLET PORTRAIT: photo above text, each chapter fits the screen width */
+@media(min-width:701px) and (orientation:portrait){.hstrack{align-items:center;gap:clamp(56px,8vw,96px)}.ch{flex-direction:column;align-items:flex-start;gap:22px;width:min(640px,78vw)}.print img{height:clamp(240px,calc(100vh - var(--navh,53px) - 680px),600px);max-width:min(640px,78vw)}.chtxt{width:100%}.chtxt p{font-size:16px}}
+
 /* PHONE: one-line nav, Story becomes a swipe strip of full-width prints */
 @media(max-width:700px){
 nav .wrap{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:18px;min-height:48px;-webkit-overflow-scrolling:touch}
